@@ -1,9 +1,16 @@
 {
-  "name": "@dipseth/dataproc-mcp-server",
+  "name": "@iflow-mcp/dipseth-dataproc-mcp-server",
   "version": "4.7.0",
   "description": "A production-ready Model Context Protocol (MCP) server for Google Cloud Dataproc operations. Provides intelligent defaults, comprehensive tooling, and seamless integration with Roo (VS Code) for big data workflows.",
   "type": "module",
-  "keywords": "[\"mcp\", \"dataproc\", \"google-cloud\", \"model-context-protocol\", \"typescript\", \"nodejs\"]",
+  "keywords": [
+    "mcp",
+    "dataproc",
+    "google-cloud",
+    "model-context-protocol",
+    "typescript",
+    "nodejs"
+  ],
   "author": {
     "name": "dipseth",
     "url": "https://github.com/dipseth"
@@ -21,8 +28,7 @@
     "node": ">=18.0.0"
   },
   "bin": {
-    "dataproc-server": "./build/index.js",
-    "dataproc-mcp": "./build/index.js"
+    "iflow-mcp-dipseth-dataproc-mcp-server": "./build/index.js"
   },
   "main": "build/index.js",
   "types": "build/index.d.ts",
